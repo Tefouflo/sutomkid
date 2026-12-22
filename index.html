@@ -3,16 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sutom Kids</title>
+  <title>Sutom Kids - Édition Noël</title>
   <style>
     :root {
-      --bg-color: #f0f7ff;
-      --primary: #2563eb;
-      --correct: #ef4444;
-      --present: #f59e0b;
-      --absent: #94a3b8;
+      --primary: #dc2626;   /* Rouge de Noël */
+      --correct: #22c55e;   /* Vert vif : lettre bien placée */
+      --present: #facc15;   /* Jaune vif : lettre mal placée */
+      --absent: #cbd5e1;    /* Gris clair : lettre absente */
       --tile-bg: #ffffff;
-      --border: #cbd5e1;
+      --border: #bfdbfe;
       --text: #1e293b;
     }
 
@@ -20,35 +19,88 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-family: 'Comic Sans MS', 'Chalkboard SE', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     }
 
     body {
-      background-color: var(--bg-color);
+      background: linear-gradient(180deg, #0f172a 0%, #1e3a8a 48%, #2563eb 78%, #e0f2fe 100%);
+      background-attachment: fixed;
       color: var(--text);
       display: flex;
       flex-direction: column;
       align-items: center;
       min-height: 100vh;
-      padding: 20px 10px;
+      padding: 48px 10px 60px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Décor de Noël en arrière-plan (SVG intégré : guirlande en haut, neige et sapin décoré) */
+    .christmas-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .christmas-bg svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Animation douce des ampoules de la guirlande */
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.9); }
+    }
+
+    .bulb-a { animation: twinkle 1.6s infinite ease-in-out; transform-origin: center; transform-box: fill-box; }
+    .bulb-b { animation: twinkle 1.6s 0.5s infinite ease-in-out; transform-origin: center; transform-box: fill-box; }
+    .bulb-c { animation: twinkle 1.6s 1.0s infinite ease-in-out; transform-origin: center; transform-box: fill-box; }
+
+    /* Contenu du jeu au-dessus du décor */
+    header, .hint-container, #message, #board, #keyboard {
+      position: relative;
+      z-index: 1;
     }
 
     header {
       text-align: center;
       margin-bottom: 12px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(4px);
+      padding: 12px 26px;
+      border-radius: 24px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      border: 3px solid #fca5a5;
     }
 
     h1 {
-      font-size: 2rem;
+      font-size: 2.1rem;
       color: var(--primary);
       letter-spacing: 2px;
       text-transform: uppercase;
+      text-shadow: 1px 2px 0 #fee2e2;
     }
 
     .subtitle {
       font-size: 0.95rem;
-      color: #64748b;
+      color: #334155;
       margin-top: 4px;
+      font-weight: 600;
+    }
+
+    .date-badge {
+      display: inline-block;
+      margin-top: 8px;
+      background-color: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 14px;
+      border-radius: 14px;
     }
 
     .hint-container {
@@ -64,33 +116,36 @@
       align-items: center;
       gap: 8px;
       font-size: 0.95rem;
-      font-weight: 600;
-      color: #475569;
+      font-weight: 700;
+      color: #1e293b;
       cursor: pointer;
       user-select: none;
-      background: #ffffff;
-      padding: 6px 14px;
+      background: rgba(255, 255, 255, 0.94);
+      padding: 7px 16px;
       border-radius: 20px;
-      border: 1px solid var(--border);
+      border: 2px solid #fde047;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
     }
 
     .hint-toggle input[type="checkbox"] {
-      width: 16px;
-      height: 16px;
+      width: 17px;
+      height: 17px;
       accent-color: var(--primary);
       cursor: pointer;
     }
 
     #hint-box {
       display: none;
-      background-color: #fef3c7;
-      border: 1px solid #f59e0b;
-      color: #92400e;
-      padding: 8px 16px;
-      border-radius: 10px;
+      background-color: #fef9c3;
+      border: 2px solid #facc15;
+      color: #854d0e;
+      padding: 10px 18px;
+      border-radius: 16px;
       font-size: 0.95rem;
+      font-weight: 600;
       max-width: 460px;
       text-align: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
     }
 
     #hint-box.visible {
@@ -98,12 +153,13 @@
     }
 
     #message {
-      min-height: 28px;
-      margin: 8px 0;
+      min-height: 30px;
+      margin: 6px 0 10px;
       font-weight: bold;
       font-size: 1.1rem;
-      color: var(--primary);
+      color: #ffffff;
       text-align: center;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
     }
 
     #board {
@@ -111,6 +167,11 @@
       flex-direction: column;
       gap: 8px;
       margin-bottom: 20px;
+      background: rgba(255, 255, 255, 0.88);
+      padding: 14px;
+      border-radius: 22px;
+      border: 3px solid #ffffff;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
     }
 
     .row {
@@ -120,121 +181,224 @@
     }
 
     .tile {
-      width: 48px;
-      height: 48px;
+      width: 46px;
+      height: 46px;
       border: 2px solid var(--border);
       background-color: var(--tile-bg);
-      border-radius: 10px;
+      border-radius: 12px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.5rem;
+      font-size: 1.45rem;
       font-weight: bold;
       text-transform: uppercase;
       user-select: none;
+      box-shadow: 0 3px 0 #cbd5e1;
       transition: transform 0.2s, background-color 0.3s;
     }
 
     .tile.filled {
       border-color: var(--primary);
-      transform: scale(1.04);
+      transform: scale(1.05);
     }
 
+    /* Lettre bien placée : VERT */
     .tile.correct {
       background-color: var(--correct);
-      border-color: var(--correct);
-      color: white;
+      border-color: #16a34a;
+      box-shadow: 0 3px 0 #15803d;
+      color: #ffffff;
     }
 
+    /* Lettre mal placée : JAUNE */
     .tile.present {
       background-color: var(--present);
-      border-color: var(--present);
-      color: white;
+      border-color: #eab308;
+      box-shadow: 0 3px 0 #ca8a04;
+      color: #422006; /* Texte foncé très lisible sur fond jaune vif */
       border-radius: 50%;
     }
 
+    /* Lettre absente : GRIS CLAIR */
     .tile.absent {
       background-color: var(--absent);
-      border-color: var(--absent);
-      color: white;
+      border-color: #94a3b8;
+      box-shadow: 0 3px 0 #94a3b8;
+      color: #475569; /* Texte ardoise lisible sur fond gris clair */
     }
 
     #keyboard {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 7px;
       width: 100%;
       max-width: 520px;
+      background: rgba(255, 255, 255, 0.88);
+      padding: 12px;
+      border-radius: 20px;
+      border: 3px solid #ffffff;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
     }
 
     .kb-row {
       display: flex;
       justify-content: center;
-      gap: 5px;
+      gap: 6px;
     }
 
     .key {
       background-color: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px 0;
+      border: 2px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 11px 0;
       flex: 1;
       font-size: 1rem;
       font-weight: bold;
       cursor: pointer;
       text-transform: uppercase;
       color: var(--text);
-      box-shadow: 0 2px 0 var(--border);
-      transition: background-color 0.2s;
+      box-shadow: 0 3px 0 #cbd5e1;
+      transition: background-color 0.2s, transform 0.1s;
     }
 
     .key:active {
       transform: translateY(2px);
-      box-shadow: none;
+      box-shadow: 0 1px 0 #cbd5e1;
     }
 
     .key.wide {
       flex: 1.6;
       font-size: 0.85rem;
-      background-color: #e2e8f0;
+      background-color: #fee2e2;
+      border-color: #fca5a5;
+      box-shadow: 0 3px 0 #fca5a5;
+      color: #991b1b;
     }
 
-    .key.correct { background-color: var(--correct); color: white; border-color: var(--correct); }
-    .key.present { background-color: var(--present); color: white; border-color: var(--present); }
-    .key.absent  { background-color: var(--absent);  color: white; border-color: var(--absent); }
-
-    .controls {
-      margin-top: 20px;
-      display: flex;
-      gap: 10px;
+    /* Touche bien placée : VERT */
+    .key.correct {
+      background-color: var(--correct);
+      color: #ffffff;
+      border-color: #16a34a;
+      box-shadow: 0 3px 0 #15803d;
     }
 
-    button.btn {
-      background-color: var(--primary);
-      color: white;
-      border: none;
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-size: 1rem;
-      font-weight: bold;
-      cursor: pointer;
+    /* Touche mal placée : JAUNE */
+    .key.present {
+      background-color: var(--present);
+      color: #422006;
+      border-color: #eab308;
+      box-shadow: 0 3px 0 #ca8a04;
     }
 
-    button.btn:hover {
-      background-color: #1d4ed8;
+    /* Touche absente : GRIS CLAIR */
+    .key.absent {
+      background-color: var(--absent);
+      color: #475569;
+      border-color: #94a3b8;
+      box-shadow: 0 3px 0 #94a3b8;
     }
 
-    @media (max-width: 450px) {
-      .tile { width: 40px; height: 40px; font-size: 1.25rem; }
+    @media (max-width: 480px) {
+      .tile { width: 34px; height: 34px; font-size: 1.1rem; }
       .key { padding: 10px 0; font-size: 0.9rem; }
     }
   </style>
 </head>
 <body>
 
+  <!-- Fond illustré de Noël avec guirlande lumineuse, flocons, sol enneigé et sapin décoré -->
+  <div class="christmas-bg" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <!-- Étoiles et flocons de neige dans le ciel -->
+      <g fill="#ffffff" opacity="0.85">
+        <circle cx="120" cy="140" r="3"/>
+        <circle cx="260" cy="95" r="2.5"/>
+        <circle cx="430" cy="160" r="3.5"/>
+        <circle cx="610" cy="110" r="2"/>
+        <circle cx="820" cy="130" r="3"/>
+        <circle cx="1010" cy="90" r="2.5"/>
+        <circle cx="1240" cy="150" r="3.5"/>
+        <circle cx="1360" cy="110" r="2.5"/>
+        <circle cx="180" cy="310" r="4" opacity="0.7"/>
+        <circle cx="340" cy="420" r="3" opacity="0.65"/>
+        <circle cx="1120" cy="290" r="4" opacity="0.75"/>
+        <circle cx="1290" cy="390" r="3.5" opacity="0.7"/>
+        <circle cx="95" cy="540" r="3.5" opacity="0.7"/>
+        <circle cx="1370" cy="520" r="4" opacity="0.7"/>
+      </g>
+
+      <!-- Guirlande lumineuse suspendue tout en haut de l'écran -->
+      <path d="M -20,12 Q 180,68 360,18 T 720,18 T 1080,18 T 1460,18" fill="none" stroke="#14532d" stroke-width="5"/>
+      <g>
+        <circle class="bulb-a" cx="70" cy="34" r="9" fill="#ef4444"/>
+        <circle class="bulb-b" cx="150" cy="45" r="9" fill="#facc15"/>
+        <circle class="bulb-c" cx="230" cy="42" r="9" fill="#22c55e"/>
+        <circle class="bulb-a" cx="310" cy="27" r="9" fill="#38bdf8"/>
+        <circle class="bulb-b" cx="430" cy="10" r="9" fill="#ef4444"/>
+        <circle class="bulb-c" cx="540" cy="6" r="9" fill="#facc15"/>
+        <circle class="bulb-a" cx="650" cy="12" r="9" fill="#22c55e"/>
+        <circle class="bulb-b" cx="790" cy="26" r="9" fill="#38bdf8"/>
+        <circle class="bulb-c" cx="900" cy="32" r="9" fill="#ef4444"/>
+        <circle class="bulb-a" cx="1010" cy="26" r="9" fill="#facc15"/>
+        <circle class="bulb-b" cx="1150" cy="10" r="9" fill="#22c55e"/>
+        <circle class="bulb-c" cx="1260" cy="6" r="9" fill="#38bdf8"/>
+        <circle class="bulb-a" cx="1370" cy="12" r="9" fill="#ef4444"/>
+      </g>
+
+      <!-- Collines enneigées en bas -->
+      <path d="M 0,770 Q 360,710 760,765 T 1440,745 L 1440,900 L 0,900 Z" fill="#f1f5f9"/>
+      <path d="M 0,805 Q 480,750 960,800 T 1440,785 L 1440,900 L 0,900 Z" fill="#ffffff"/>
+
+      <!-- Grand sapin de Noël décoré à droite -->
+      <g transform="translate(1150, 445)">
+        <!-- Tronc -->
+        <rect x="78" y="295" width="44" height="58" rx="6" fill="#78350f"/>
+        <!-- Étages de branches -->
+        <polygon points="100,15 22,135 178,135" fill="#15803d"/>
+        <polygon points="100,80 8,215 192,215" fill="#166534"/>
+        <polygon points="100,150 -8,300 208,300" fill="#14532d"/>
+        <!-- Guirlandes dorées sur le sapin -->
+        <path d="M 48,105 Q 100,128 152,105" fill="none" stroke="#fde047" stroke-width="5" stroke-linecap="round"/>
+        <path d="M 32,182 Q 100,212 168,182" fill="none" stroke="#fde047" stroke-width="5" stroke-linecap="round"/>
+        <path d="M 16,262 Q 100,298 184,262" fill="none" stroke="#fde047" stroke-width="6" stroke-linecap="round"/>
+        <!-- Boules de Noël -->
+        <circle cx="82" cy="82" r="8" fill="#ef4444"/>
+        <circle cx="122" cy="95" r="8" fill="#38bdf8"/>
+        <circle cx="62" cy="158" r="9" fill="#facc15"/>
+        <circle cx="105" cy="165" r="9" fill="#ef4444"/>
+        <circle cx="142" cy="152" r="8" fill="#f472b6"/>
+        <circle cx="48" cy="238" r="10" fill="#38bdf8"/>
+        <circle cx="95" cy="248" r="10" fill="#facc15"/>
+        <circle cx="145" cy="235" r="10" fill="#ef4444"/>
+        <!-- Étoile au sommet -->
+        <polygon points="100,-14 107,4 126,4 111,15 117,33 100,22 83,33 89,15 74,4 93,4" fill="#facc15" stroke="#eab308" stroke-width="2"/>
+        <!-- Cadeaux au pied du sapin -->
+        <rect x="20" y="318" width="46" height="36" rx="4" fill="#ef4444"/>
+        <rect x="40" y="318" width="6" height="36" fill="#facc15"/>
+        <rect x="20" y="333" width="46" height="6" fill="#facc15"/>
+        <rect x="132" y="324" width="40" height="30" rx="4" fill="#3b82f6"/>
+        <rect x="149" y="324" width="6" height="30" fill="#ffffff"/>
+      </g>
+
+      <!-- Petit sapin secondaire à gauche pour équilibrer la scène -->
+      <g transform="translate(80, 565) scale(0.65)">
+        <rect x="82" y="275" width="36" height="45" rx="5" fill="#78350f"/>
+        <polygon points="100,30 30,135 170,135" fill="#166534"/>
+        <polygon points="100,95 15,205 185,205" fill="#15803d"/>
+        <polygon points="100,155 0,280 200,280" fill="#14532d"/>
+        <circle cx="85" cy="105" r="8" fill="#ef4444"/>
+        <circle cx="120" cy="165" r="8" fill="#facc15"/>
+        <circle cx="70" cy="235" r="9" fill="#38bdf8"/>
+        <circle cx="130" cy="240" r="9" fill="#ef4444"/>
+      </g>
+    </svg>
+  </div>
+
   <header>
     <h1>Sutom Kids</h1>
-    <p class="subtitle">Devine le mot en 6 essais !</p>
+    <p class="subtitle">Devine le mot du jour en 6 essais !</p>
+    <div id="date-info" class="date-badge">Chargement de la date...</div>
   </header>
 
   <div class="hint-container">
@@ -249,34 +413,7 @@
   <div id="board"></div>
   <div id="keyboard"></div>
 
-  <div class="controls">
-    <button class="btn" onclick="initGame()">Nouveau mot</button>
-  </div>
-
   <script>
-    const WORDS = [
-      { word: "CHAT", hint: "Petit animal domestique qui miaule et adore le lait." },
-      { word: "CHIEN", hint: "Le meilleur ami de l'homme, il aboie et remue la queue." },
-      { word: "LION", hint: "On l'appelle le roi des animaux, il a une grande crinière." },
-      { word: "LAPIN", hint: "Il a de longues oreilles et adore croquer des carottes." },
-      { word: "CHEVAL", hint: "Grand animal qui galope et que l'on peut monter." },
-      { word: "POMME", hint: "Fruit rond, rouge ou vert, qui pousse dans un verger." },
-      { word: "BANANE", hint: "Fruit jaune et courbé qu'il faut éplucher avant de manger." },
-      { word: "FRAISE", hint: "Petit fruit rouge d'été avec plein de petits grains." },
-      { word: "SOLEIL", hint: "Étoile brillante qui nous éclaire et nous réchauffe le jour." },
-      { word: "NUAGE", hint: "Masse blanche ou grise dans le ciel qui apporte parfois la pluie." },
-      { word: "ARBRE", hint: "Grande plante avec un tronc en bois, des branches et des feuilles." },
-      { word: "ECOLE", hint: "Endroit où l'on va pour apprendre à lire, écrire et compter." },
-      { word: "CRAYON", hint: "Objet en bois avec une mine pour écrire ou dessiner." },
-      { word: "LIVRE", hint: "On tourne ses pages pour lire une belle histoire." },
-      { word: "MAISON", hint: "Bâtiment avec un toit et des fenêtres où habite une famille." },
-      { word: "BALLON", hint: "Objet rond que l'on fait rebondir ou dans lequel on tape au foot." },
-      { word: "TRAIN", hint: "Moyen de transport très long qui roule sur des rails." },
-      { word: "AVION", hint: "Il a deux grandes ailes et vole très haut dans le ciel." },
-      { word: "BATEAU", hint: "Il flotte et avance sur l'eau de la mer ou des rivières." },
-      { word: "VELO", hint: "Il a deux roues et avance quand on appuie sur les pédales." }
-    ];
-
     const MAX_ATTEMPTS = 6;
     const KEYBOARD_ROWS = [
       ["A", "Z", "E", "R", "T", "Y", "U", "I", "O", "P"],
@@ -290,12 +427,14 @@
     let currentGuess = "";
     let gameOver = false;
     let keyStatuses = {};
+    let storageKey = "";
 
     const boardEl = document.getElementById("board");
     const keyboardEl = document.getElementById("keyboard");
     const messageEl = document.getElementById("message");
     const hintCheckbox = document.getElementById("hint-checkbox");
     const hintBox = document.getElementById("hint-box");
+    const dateInfoEl = document.getElementById("date-info");
 
     hintCheckbox.addEventListener("change", () => {
       if (hintCheckbox.checked) {
@@ -309,24 +448,91 @@
       return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
     }
 
-    function initGame() {
-      const randomEntry = WORDS[Math.floor(Math.random() * WORDS.length)];
-      targetWord = normalize(randomEntry.word);
-      currentHint = randomEntry.hint;
+    function getDayOfYear(dateObj) {
+      const start = new Date(dateObj.getFullYear(), 0, 0);
+      const diff = (dateObj - start) + ((start.getTimezoneOffset() - dateObj.getTimezoneOffset()) * 60 * 1000);
+      const oneDay = 1000 * 60 * 60 * 24;
+      return Math.floor(diff / oneDay);
+    }
 
-      hintCheckbox.checked = false;
-      hintBox.classList.remove("visible");
-      hintBox.textContent = `Indice : ${currentHint}`;
+    async function getCurrentParisDate() {
+      try {
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 3000);
+        const response = await fetch("https://timeapi.io/api/Time/current/zone?timeZone=Europe/Paris", {
+          signal: controller.signal
+        });
+        clearTimeout(timeoutId);
+        if (response.ok) {
+          const data = await response.json();
+          return new Date(data.year, data.month - 1, data.day);
+        }
+      } catch (e) {
+      }
+      return new Date();
+    }
 
-      currentRow = 0;
-      currentGuess = targetWord[0];
-      gameOver = false;
-      keyStatuses = {};
-      messageEl.textContent = "";
+    async function initDailyGame() {
+      try {
+        const [today, response] = await Promise.all([
+          getCurrentParisDate(),
+          fetch("mots-2027.json")
+        ]);
 
-      renderBoard();
-      renderKeyboard();
-      updateCurrentRowDisplay();
+        if (!response.ok) {
+          throw new Error("Impossible de charger le fichier mots-2027.json");
+        }
+
+        const wordsList = await response.json();
+        const dayNumber = getDayOfYear(today);
+        const lineIndex = (dayNumber - 1) % wordsList.length;
+        const dailyEntry = wordsList[lineIndex];
+
+        const formattedDate = today.toLocaleDateString("fr-FR", {
+          weekday: "long",
+          day: "numeric",
+          month: "long",
+          year: "numeric"
+        });
+        dateInfoEl.textContent = `${formattedDate} (Jour n°${dayNumber})`;
+
+        targetWord = normalize(dailyEntry.word);
+        currentHint = dailyEntry.hint;
+        storageKey = `sutomkids_${today.getFullYear()}_${dayNumber}`;
+
+        hintCheckbox.checked = false;
+        hintBox.classList.remove("visible");
+        hintBox.textContent = `Indice : ${currentHint}`;
+
+        renderBoard();
+        renderKeyboard();
+        restoreSavedProgress();
+      } catch (error) {
+        dateInfoEl.textContent = "Erreur de chargement";
+        messageEl.textContent = "Lancez le jeu via un serveur local (ex: Live Server) pour lire mots-2027.json.";
+        console.error(error);
+      }
+    }
+
+    function saveProgress(guesses, won) {
+      localStorage.setItem(storageKey, JSON.stringify({ guesses, won }));
+    }
+
+    function restoreSavedProgress() {
+      const saved = localStorage.getItem(storageKey);
+      if (!saved) {
+        currentRow = 0;
+        currentGuess = targetWord[0];
+        gameOver = false;
+        updateCurrentRowDisplay();
+        return;
+      }
+
+      const { guesses } = JSON.parse(saved);
+      guesses.forEach(guess => {
+        currentGuess = guess;
+        evaluateGuess(false);
+      });
     }
 
     function renderBoard() {
@@ -390,7 +596,7 @@
     }
 
     function handleInput(key) {
-      if (gameOver) return;
+      if (gameOver || !targetWord) return;
       messageEl.textContent = "";
 
       if (key === "EFFACER" || key === "BACKSPACE") {
@@ -413,7 +619,10 @@
         messageEl.textContent = `Le mot doit contenir ${targetWord.length} lettres !`;
         return;
       }
+      evaluateGuess(true);
+    }
 
+    function evaluateGuess(shouldSave) {
       const result = Array(targetWord.length).fill("absent");
       const targetLetters = targetWord.split("");
       const guessLetters = currentGuess.split("");
@@ -439,6 +648,7 @@
       for (let i = 0; i < targetWord.length; i++) {
         const tile = document.getElementById(`tile-${currentRow}-${i}`);
         const letter = currentGuess[i];
+        tile.textContent = letter;
         tile.classList.remove("filled");
         tile.classList.add(result[i]);
 
@@ -454,15 +664,22 @@
 
       renderKeyboard();
 
-      if (currentGuess === targetWord) {
-        messageEl.textContent = `Bravo ! Tu as trouvé le mot ${targetWord} !`;
+      const won = currentGuess === targetWord;
+      if (shouldSave) {
+        const existing = JSON.parse(localStorage.getItem(storageKey) || '{"guesses":[]}');
+        existing.guesses.push(currentGuess);
+        saveProgress(existing.guesses, won);
+      }
+
+      if (won) {
+        messageEl.textContent = `Bravo ! Tu as trouvé le mot du jour : ${targetWord} ! Reviens demain pour un nouveau mot.`;
         gameOver = true;
         return;
       }
 
       currentRow++;
       if (currentRow >= MAX_ATTEMPTS) {
-        messageEl.textContent = `Dommage ! Le mot était : ${targetWord}`;
+        messageEl.textContent = `Dommage ! Le mot du jour était : ${targetWord}. Reviens demain !`;
         gameOver = true;
         return;
       }
@@ -478,7 +695,7 @@
       }
     });
 
-    initGame();
+    initDailyGame();
   </script>
 </body>
 </html>
