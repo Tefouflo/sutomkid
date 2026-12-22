@@ -1,0 +1,1827 @@
+[
+  {
+    "word": "LECON",
+    "hint": "Ce que l'on apprend et révise à l'école.",
+    "day": 1
+  },
+  {
+    "word": "FORET",
+    "hint": "Grand espace couvert de nombreux arbres.",
+    "day": 2
+  },
+  {
+    "word": "SINGE",
+    "hint": "Animal agile qui grimpe aux arbres et adore les bananes.",
+    "day": 3
+  },
+  {
+    "word": "BLEU",
+    "hint": "Couleur du ciel sans nuages et de la mer.",
+    "day": 4
+  },
+  {
+    "word": "COMPTER",
+    "hint": "Dire les nombres les uns après les autres.",
+    "day": 5
+  },
+  {
+    "word": "PARLER",
+    "hint": "Dire des mots pour communiquer.",
+    "day": 6
+  },
+  {
+    "word": "JUDO",
+    "hint": "Art martial japonais pratiqué en kimono sur un tatami.",
+    "day": 7
+  },
+  {
+    "word": "NOUVEAU",
+    "hint": "Qui vient d'apparaître ou d'être créé.",
+    "day": 8
+  },
+  {
+    "word": "FLEUR",
+    "hint": "Partie colorée et parfumée d'une plante.",
+    "day": 9
+  },
+  {
+    "word": "PORTE",
+    "hint": "Ouverture avec une poignée pour entrer ou sortir d'une pièce.",
+    "day": 10
+  },
+  {
+    "word": "CHAT",
+    "hint": "Petit animal domestique qui miaule et adore le lait.",
+    "day": 11
+  },
+  {
+    "word": "POUPEE",
+    "hint": "Jouet qui a la forme d'un bébé ou d'un enfant.",
+    "day": 12
+  },
+  {
+    "word": "PLAFOND",
+    "hint": "Surface au-dessus de nos têtes dans une pièce.",
+    "day": 13
+  },
+  {
+    "word": "CRAYON",
+    "hint": "Objet en bois avec une mine pour écrire ou dessiner.",
+    "day": 14
+  },
+  {
+    "word": "RIDEAU",
+    "hint": "Tissu suspendu devant une fenêtre.",
+    "day": 15
+  },
+  {
+    "word": "JOYEUX",
+    "hint": "Qui ressent de la joie et de la bonne humeur.",
+    "day": 16
+  },
+  {
+    "word": "OIGNON",
+    "hint": "Légume qui pique les yeux quand on le coupe.",
+    "day": 17
+  },
+  {
+    "word": "GANT",
+    "hint": "Accessoire qui couvre la main et chaque doigt contre le froid.",
+    "day": 18
+  },
+  {
+    "word": "PIEUVRE",
+    "hint": "Animal marin avec huit longs bras appelés tentacules.",
+    "day": 19
+  },
+  {
+    "word": "TABLEAU",
+    "hint": "Grand panneau sur lequel le maître écrit à la craie ou au feutre.",
+    "day": 20
+  },
+  {
+    "word": "PINCEAU",
+    "hint": "Outil avec des poils au bout d'un manche pour peindre.",
+    "day": 21
+  },
+  {
+    "word": "CHIEN",
+    "hint": "Le meilleur ami de l'homme, il aboie et remue la queue.",
+    "day": 22
+  },
+  {
+    "word": "COURIR",
+    "hint": "Se déplacer très vite avec ses jambes.",
+    "day": 23
+  },
+  {
+    "word": "RACINE",
+    "hint": "Partie cachée sous la terre qui nourrit la plante.",
+    "day": 24
+  },
+  {
+    "word": "SALADE",
+    "hint": "Légume aux grandes feuilles vertes que l'on assaisonne.",
+    "day": 25
+  },
+  {
+    "word": "BONBON",
+    "hint": "Petite friandise sucrée de toutes les couleurs.",
+    "day": 26
+  },
+  {
+    "word": "JEUDI",
+    "hint": "Quatrième jour de la semaine.",
+    "day": 27
+  },
+  {
+    "word": "CUISINIER",
+    "hint": "Personne qui prépare de bons plats.",
+    "day": 28
+  },
+  {
+    "word": "AMITIE",
+    "hint": "Sentiment d'affection entre deux amis.",
+    "day": 29
+  },
+  {
+    "word": "DESSIN",
+    "hint": "Image réalisée avec des crayons ou des feutres.",
+    "day": 30
+  },
+  {
+    "word": "DOCTEUR",
+    "hint": "Médecin qui soigne les personnes malades.",
+    "day": 31
+  },
+  {
+    "word": "DANSE",
+    "hint": "Art de bouger son corps en rythme avec la musique.",
+    "day": 32
+  },
+  {
+    "word": "TRESOR",
+    "hint": "Ensemble de richesses cachées que cherchent les pirates.",
+    "day": 33
+  },
+  {
+    "word": "CINEMA",
+    "hint": "Salle sombre avec un grand écran pour voir des films.",
+    "day": 34
+  },
+  {
+    "word": "OCTOBRE",
+    "hint": "Dixième mois de l'année.",
+    "day": 35
+  },
+  {
+    "word": "RENARD",
+    "hint": "Petit animal sauvage au pelage roux et à la queue touffue.",
+    "day": 36
+  },
+  {
+    "word": "AIMER",
+    "hint": "Avoir beaucoup d'affection pour quelqu'un ou quelque chose.",
+    "day": 37
+  },
+  {
+    "word": "TAMBOUR",
+    "hint": "Instrument à percussion sur lequel on tape avec des baguettes.",
+    "day": 38
+  },
+  {
+    "word": "RIVIERE",
+    "hint": "Cours d'eau qui coule vers un fleuve ou la mer.",
+    "day": 39
+  },
+  {
+    "word": "COURSE",
+    "hint": "Action de courir le plus vite possible.",
+    "day": 40
+  },
+  {
+    "word": "BEAU",
+    "hint": "Qui est agréable à regarder.",
+    "day": 41
+  },
+  {
+    "word": "VIEUX",
+    "hint": "Qui existe depuis très longtemps.",
+    "day": 42
+  },
+  {
+    "word": "PIANO",
+    "hint": "Grand instrument de musique avec des touches blanches et noires.",
+    "day": 43
+  },
+  {
+    "word": "CRABE",
+    "hint": "Animal marin avec une carapace et deux pinces qui marche de côté.",
+    "day": 44
+  },
+  {
+    "word": "COCHON",
+    "hint": "Animal rose de la ferme avec un groin et une queue en tire-bouchon.",
+    "day": 45
+  },
+  {
+    "word": "PANTALON",
+    "hint": "Vêtement qui couvre chaque jambe séparément.",
+    "day": 46
+  },
+  {
+    "word": "SECRET",
+    "hint": "Information que l'on garde cachée.",
+    "day": 47
+  },
+  {
+    "word": "CASSEROLE",
+    "hint": "Ustensile de cuisine avec un manche pour faire chauffer.",
+    "day": 48
+  },
+  {
+    "word": "CERFVOLANT",
+    "hint": "Jouet léger attaché à un fil qui vole grâce au vent.",
+    "day": 49
+  },
+  {
+    "word": "CHAISE",
+    "hint": "Meuble avec un dossier sur lequel on s'assoit.",
+    "day": 50
+  },
+  {
+    "word": "FARINE",
+    "hint": "Poudre blanche obtenue en moulant des grains de blé.",
+    "day": 51
+  },
+  {
+    "word": "BANANE",
+    "hint": "Fruit jaune et courbé qu'il faut éplucher avant de manger.",
+    "day": 52
+  },
+  {
+    "word": "DRAGON",
+    "hint": "Créature imaginaire ailée qui crache du feu.",
+    "day": 53
+  },
+  {
+    "word": "YAOURT",
+    "hint": "Dessert lacté crémeux que l'on mange à la petite cuillère.",
+    "day": 54
+  },
+  {
+    "word": "LIRE",
+    "hint": "Parcourir des yeux un texte pour le comprendre.",
+    "day": 55
+  },
+  {
+    "word": "BUREAU",
+    "hint": "Table de travail avec des tiroirs.",
+    "day": 56
+  },
+  {
+    "word": "ESCALIER",
+    "hint": "Suite de marches permettant de monter ou descendre d'un étage.",
+    "day": 57
+  },
+  {
+    "word": "POIRE",
+    "hint": "Fruit doux et juteux plus large en bas qu'en haut.",
+    "day": 58
+  },
+  {
+    "word": "BISCUIT",
+    "hint": "Petit gâteau sec et croquant pour le goûter.",
+    "day": 59
+  },
+  {
+    "word": "OEIL",
+    "hint": "Organe de la vue qui permet de voir.",
+    "day": 60
+  },
+  {
+    "word": "VERT",
+    "hint": "Couleur de l'herbe, des feuilles et des grenouilles.",
+    "day": 61
+  },
+  {
+    "word": "CHANTER",
+    "hint": "Produire des sons musicaux avec sa voix.",
+    "day": 62
+  },
+  {
+    "word": "ECHECS",
+    "hint": "Jeu de réflexion avec un roi, une dame et des pions.",
+    "day": 63
+  },
+  {
+    "word": "ARMOIRE",
+    "hint": "Grand meuble à portes pour ranger les vêtements.",
+    "day": 64
+  },
+  {
+    "word": "ABEILLE",
+    "hint": "Petit insecte jaune et noir qui fabrique le miel.",
+    "day": 65
+  },
+  {
+    "word": "REGARDER",
+    "hint": "Porter ses yeux vers quelque chose pour le voir.",
+    "day": 66
+  },
+  {
+    "word": "MARIN",
+    "hint": "Personne qui navigue sur un bateau.",
+    "day": 67
+  },
+  {
+    "word": "PRINCESSE",
+    "hint": "Fille d'un roi et d'une reine dans les contes.",
+    "day": 68
+  },
+  {
+    "word": "FROMAGE",
+    "hint": "Aliment fabriqué avec du lait caillé et affiné.",
+    "day": 69
+  },
+  {
+    "word": "BALAI",
+    "hint": "Outil avec un long manche et des poils pour nettoyer le sol.",
+    "day": 70
+  },
+  {
+    "word": "ECOUTER",
+    "hint": "Prêter attention à un son ou à quelqu'un qui parle.",
+    "day": 71
+  },
+  {
+    "word": "TERRE",
+    "hint": "La planète sur laquelle nous vivons, ou le sol où poussent les plantes.",
+    "day": 72
+  },
+  {
+    "word": "OURS",
+    "hint": "Gros animal poilu qui aime le miel et dort l'hiver.",
+    "day": 73
+  },
+  {
+    "word": "BOIRE",
+    "hint": "Avaler un liquide comme de l'eau ou du jus.",
+    "day": 74
+  },
+  {
+    "word": "ECOLE",
+    "hint": "Endroit où l'on va pour apprendre à lire, écrire et compter.",
+    "day": 75
+  },
+  {
+    "word": "DORMIR",
+    "hint": "Se reposer les yeux fermés pendant la nuit.",
+    "day": 76
+  },
+  {
+    "word": "DROLES",
+    "hint": "Qui fait rire et amuse beaucoup.",
+    "day": 77
+  },
+  {
+    "word": "DOMINO",
+    "hint": "Petit rectangle noir avec des points blancs pour jouer.",
+    "day": 78
+  },
+  {
+    "word": "AVRIL",
+    "hint": "Quatrième mois de l'année, célèbre pour ses poissons en papier.",
+    "day": 79
+  },
+  {
+    "word": "POIREAU",
+    "hint": "Long légume blanc et vert utilisé dans la soupe.",
+    "day": 80
+  },
+  {
+    "word": "VOYAGE",
+    "hint": "Déplacement vers un endroit lointain pour découvrir.",
+    "day": 81
+  },
+  {
+    "word": "COLLINE",
+    "hint": "Petit relief arrondi moins haut qu'une montagne.",
+    "day": 82
+  },
+  {
+    "word": "BALLON",
+    "hint": "Objet rond que l'on fait rebondir ou dans lequel on tape au foot.",
+    "day": 83
+  },
+  {
+    "word": "ROSE",
+    "hint": "Couleur douce entre le rouge et le blanc.",
+    "day": 84
+  },
+  {
+    "word": "COPAIN",
+    "hint": "Camarade avec qui l'on aime jouer.",
+    "day": 85
+  },
+  {
+    "word": "OMBRE",
+    "hint": "Zone sombre créée quand un objet bloque la lumière.",
+    "day": 86
+  },
+  {
+    "word": "LAPIN",
+    "hint": "Il a de longues oreilles et adore croquer des carottes.",
+    "day": 87
+  },
+  {
+    "word": "TETE",
+    "hint": "Partie haute du corps qui porte le visage et les cheveux.",
+    "day": 88
+  },
+  {
+    "word": "PEAU",
+    "hint": "Enveloppe qui recouvre tout le corps.",
+    "day": 89
+  },
+  {
+    "word": "KOALA",
+    "hint": "Petit animal d'Australie qui dort dans les eucalyptus.",
+    "day": 90
+  },
+  {
+    "word": "DOIGT",
+    "hint": "Chacune des cinq extrémités de la main.",
+    "day": 91
+  },
+  {
+    "word": "DESERT",
+    "hint": "Région très sèche avec beaucoup de sable et presque pas de pluie.",
+    "day": 92
+  },
+  {
+    "word": "COEUR",
+    "hint": "Organe dans la poitrine qui bat et fait circuler le sang.",
+    "day": 93
+  },
+  {
+    "word": "REQUIN",
+    "hint": "Grand poisson des mers avec des dents très pointues.",
+    "day": 94
+  },
+  {
+    "word": "DEVOIR",
+    "hint": "Exercice à faire à la maison après l'école.",
+    "day": 95
+  },
+  {
+    "word": "CURIOSITE",
+    "hint": "Envie d'apprendre et de découvrir des choses nouvelles.",
+    "day": 96
+  },
+  {
+    "word": "TAPIS",
+    "hint": "Étoffe épaisse posée sur le sol pour le décorer.",
+    "day": 97
+  },
+  {
+    "word": "ETOILE",
+    "hint": "Point lumineux qui brille dans le ciel la nuit.",
+    "day": 98
+  },
+  {
+    "word": "VENDREDI",
+    "hint": "Dernier jour d'école avant le week-end.",
+    "day": 99
+  },
+  {
+    "word": "SAMEDI",
+    "hint": "Premier jour du week-end.",
+    "day": 100
+  },
+  {
+    "word": "VAGUE",
+    "hint": "Mouvement de l'eau à la surface de la mer.",
+    "day": 101
+  },
+  {
+    "word": "MANTEAU",
+    "hint": "Vêtement épais que l'on met par-dessus les autres quand il fait froid.",
+    "day": 102
+  },
+  {
+    "word": "BOULANGER",
+    "hint": "Artisan qui fabrique et vend le pain et les croissants.",
+    "day": 103
+  },
+  {
+    "word": "COUTEAU",
+    "hint": "Couvert avec une lame qui sert à couper.",
+    "day": 104
+  },
+  {
+    "word": "ECHARPE",
+    "hint": "Longue bande de tissu que l'on enroule autour du cou.",
+    "day": 105
+  },
+  {
+    "word": "BONHEUR",
+    "hint": "État de grande joie et de satisfaction.",
+    "day": 106
+  },
+  {
+    "word": "CUISINE",
+    "hint": "Pièce où l'on prépare les repas.",
+    "day": 107
+  },
+  {
+    "word": "CHEVEU",
+    "hint": "Poil qui pousse sur le sommet de la tête.",
+    "day": 108
+  },
+  {
+    "word": "COUPE",
+    "hint": "Trophée remis au vainqueur d'un tournoi.",
+    "day": 109
+  },
+  {
+    "word": "PIED",
+    "hint": "Partie au bout de la jambe sur laquelle on se tient debout.",
+    "day": 110
+  },
+  {
+    "word": "CHANTEUR",
+    "hint": "Artiste qui interprète des chansons avec sa voix.",
+    "day": 111
+  },
+  {
+    "word": "PLAGE",
+    "hint": "Étendue de sable ou de galets au bord de la mer.",
+    "day": 112
+  },
+  {
+    "word": "COLLE",
+    "hint": "Produit qui permet de fixer deux feuilles ensemble.",
+    "day": 113
+  },
+  {
+    "word": "VESTE",
+    "hint": "Vêtement à manches ouvert devant qui couvre le haut du corps.",
+    "day": 114
+  },
+  {
+    "word": "CYGNE",
+    "hint": "Grand oiseau blanc au long cou gracieux qui nage sur les lacs.",
+    "day": 115
+  },
+  {
+    "word": "CHEVAL",
+    "hint": "Grand animal qui galope et que l'on peut monter.",
+    "day": 116
+  },
+  {
+    "word": "POMPIER",
+    "hint": "Personne courageuse qui éteint les incendies et porte secours.",
+    "day": 117
+  },
+  {
+    "word": "CLASSE",
+    "hint": "Salle de l'école où les élèves travaillent avec leur enseignant.",
+    "day": 118
+  },
+  {
+    "word": "CADEAU",
+    "hint": "Objet que l'on offre pour faire plaisir.",
+    "day": 119
+  },
+  {
+    "word": "GRAND",
+    "hint": "Qui a une taille importante, le contraire de petit.",
+    "day": 120
+  },
+  {
+    "word": "SOUPE",
+    "hint": "Plat liquide et chaud préparé avec des légumes cuits.",
+    "day": 121
+  },
+  {
+    "word": "LAMPE",
+    "hint": "Objet électrique qui éclaire une pièce.",
+    "day": 122
+  },
+  {
+    "word": "VOLER",
+    "hint": "Se déplacer dans les airs comme un oiseau.",
+    "day": 123
+  },
+  {
+    "word": "PIGEON",
+    "hint": "Oiseau gris que l'on voit souvent sur les places des villes.",
+    "day": 124
+  },
+  {
+    "word": "GIRAFE",
+    "hint": "Animal d'Afrique avec un très long cou pour manger les feuilles hautes.",
+    "day": 125
+  },
+  {
+    "word": "PHRASE",
+    "hint": "Suite de mots qui commence par une majuscule et finit par un point.",
+    "day": 126
+  },
+  {
+    "word": "SOLEIL",
+    "hint": "Étoile brillante qui nous éclaire et nous réchauffe le jour.",
+    "day": 127
+  },
+  {
+    "word": "LANGUE",
+    "hint": "Muscle dans la bouche qui permet de goûter et parler.",
+    "day": 128
+  },
+  {
+    "word": "PIRATE",
+    "hint": "Aventurier des mers qui cherche des trésors.",
+    "day": 129
+  },
+  {
+    "word": "RIRE",
+    "hint": "Exprimer sa joie en faisant entendre un son gai.",
+    "day": 130
+  },
+  {
+    "word": "VELO",
+    "hint": "Il a deux roues et avance quand on appuie sur les pédales.",
+    "day": 131
+  },
+  {
+    "word": "LAMA",
+    "hint": "Animal d'Amérique du Sud au long cou qui crache quand il est fâché.",
+    "day": 132
+  },
+  {
+    "word": "LENT",
+    "hint": "Qui met beaucoup de temps à avancer, comme un escargot.",
+    "day": 133
+  },
+  {
+    "word": "CANARD",
+    "hint": "Oiseau qui nage sur les mares et fait coin-coin.",
+    "day": 134
+  },
+  {
+    "word": "VOITURE",
+    "hint": "Véhicule à quatre roues avec un moteur et un volant.",
+    "day": 135
+  },
+  {
+    "word": "GATEAU",
+    "hint": "Pâtisserie sucrée que l'on partage pour un anniversaire.",
+    "day": 136
+  },
+  {
+    "word": "BLANC",
+    "hint": "Couleur de la neige, du lait et des nuages.",
+    "day": 137
+  },
+  {
+    "word": "TORTUE",
+    "hint": "Animal très lent qui porte sa maison sur son dos.",
+    "day": 138
+  },
+  {
+    "word": "DICTEE",
+    "hint": "Exercice où l'on écrit un texte lu à haute voix sans faire de fautes.",
+    "day": 139
+  },
+  {
+    "word": "LEZARD",
+    "hint": "Petit reptile qui aime se chauffer au soleil sur les pierres.",
+    "day": 140
+  },
+  {
+    "word": "SORCIERE",
+    "hint": "Personnage des contes qui vole sur un balai.",
+    "day": 141
+  },
+  {
+    "word": "MEDAILLE",
+    "hint": "Récompense en or, argent ou bronze gagnée lors d'une compétition.",
+    "day": 142
+  },
+  {
+    "word": "TROUSSE",
+    "hint": "Petite pochette où l'on range ses stylos et crayons.",
+    "day": 143
+  },
+  {
+    "word": "PECHE",
+    "hint": "Fruit d'été à la peau toute douce et veloutée.",
+    "day": 144
+  },
+  {
+    "word": "AIGLE",
+    "hint": "Grand oiseau rapace qui vole très haut dans les montagnes.",
+    "day": 145
+  },
+  {
+    "word": "PATISSIER",
+    "hint": "Artisan qui prépare des gâteaux et des tartes.",
+    "day": 146
+  },
+  {
+    "word": "PUZZLE",
+    "hint": "Jeu de patience composé de pièces à assembler.",
+    "day": 147
+  },
+  {
+    "word": "PILOTE",
+    "hint": "Personne qui conduit un avion ou une voiture de course.",
+    "day": 148
+  },
+  {
+    "word": "DONNER",
+    "hint": "Offrir quelque chose à quelqu'un.",
+    "day": 149
+  },
+  {
+    "word": "ABRICOT",
+    "hint": "Petit fruit orange d'été avec un noyau lisse à l'intérieur.",
+    "day": 150
+  },
+  {
+    "word": "ROBE",
+    "hint": "Vêtement d'une seule pièce porté par les filles ou les femmes.",
+    "day": 151
+  },
+  {
+    "word": "PRUNE",
+    "hint": "Petit fruit violet ou jaune qui pousse sur un prunier.",
+    "day": 152
+  },
+  {
+    "word": "FOURMI",
+    "hint": "Tout petit insecte très travailleur qui vit en colonie.",
+    "day": 153
+  },
+  {
+    "word": "CREPE",
+    "hint": "Galette fine et sucrée que l'on fait sauter à la poêle.",
+    "day": 154
+  },
+  {
+    "word": "CERISE",
+    "hint": "Petit fruit rouge rond avec un noyau et une longue queue.",
+    "day": 155
+  },
+  {
+    "word": "ANANAS",
+    "hint": "Fruit exotique piquant avec une couronne de feuilles vertes.",
+    "day": 156
+  },
+  {
+    "word": "PLUIE",
+    "hint": "Gouttes d'eau qui tombent des nuages.",
+    "day": 157
+  },
+  {
+    "word": "POESIE",
+    "hint": "Texte souvent en rimes que l'on apprend par cœur.",
+    "day": 158
+  },
+  {
+    "word": "DROLE",
+    "hint": "Qui fait rire et amuse beaucoup.",
+    "day": 159
+  },
+  {
+    "word": "NOVEMBRE",
+    "hint": "Onzième mois de l'année.",
+    "day": 160
+  },
+  {
+    "word": "PETIT",
+    "hint": "Qui a une faible taille, le contraire de grand.",
+    "day": 161
+  },
+  {
+    "word": "TROMPETTE",
+    "hint": "Instrument en métal doré dans lequel on souffle fort.",
+    "day": 162
+  },
+  {
+    "word": "AIDER",
+    "hint": "Apporter son soutien à quelqu'un qui en a besoin.",
+    "day": 163
+  },
+  {
+    "word": "SAUTER",
+    "hint": "Quitter le sol en poussant sur ses jambes.",
+    "day": 164
+  },
+  {
+    "word": "SABLE",
+    "hint": "Petits grains fins que l'on trouve sur la plage ou dans le désert.",
+    "day": 165
+  },
+  {
+    "word": "JUILLET",
+    "hint": "Septième mois de l'année.",
+    "day": 166
+  },
+  {
+    "word": "NEIGE",
+    "hint": "Flocons blancs et glacés qui tombent en hiver.",
+    "day": 167
+  },
+  {
+    "word": "JAMBE",
+    "hint": "Membre du corps qui permet de marcher et courir.",
+    "day": 168
+  },
+  {
+    "word": "VIOLET",
+    "hint": "Couleur obtenue en mélangeant du rouge et du bleu.",
+    "day": 169
+  },
+  {
+    "word": "FOURCHETTE",
+    "hint": "Couvert muni de dents pour piquer les aliments.",
+    "day": 170
+  },
+  {
+    "word": "BRAS",
+    "hint": "Membre du corps relié à l'épaule qui se termine par la main.",
+    "day": 171
+  },
+  {
+    "word": "MARCHER",
+    "hint": "Avancer en mettant un pied devant l'autre.",
+    "day": 172
+  },
+  {
+    "word": "GRIS",
+    "hint": "Couleur obtenue en mélangeant du noir et du blanc.",
+    "day": 173
+  },
+  {
+    "word": "COURAGE",
+    "hint": "Force morale pour affronter la peur ou une difficulté.",
+    "day": 174
+  },
+  {
+    "word": "NATURE",
+    "hint": "Ensemble des animaux, plantes et paysages qui nous entourent.",
+    "day": 175
+  },
+  {
+    "word": "CHAMBRE",
+    "hint": "Pièce de la maison où l'on dort.",
+    "day": 176
+  },
+  {
+    "word": "NUIT",
+    "hint": "Moment où il fait noir et où l'on dort.",
+    "day": 177
+  },
+  {
+    "word": "FERMER",
+    "hint": "Actionner une porte ou une fenêtre pour qu'elle ne soit plus ouverte.",
+    "day": 178
+  },
+  {
+    "word": "GENTIL",
+    "hint": "Qui est aimable et doux avec les autres.",
+    "day": 179
+  },
+  {
+    "word": "MOUTON",
+    "hint": "Animal de la ferme couvert de laine blanche.",
+    "day": 180
+  },
+  {
+    "word": "REVE",
+    "hint": "Histoire que l'on imagine dans sa tête en dormant.",
+    "day": 181
+  },
+  {
+    "word": "GLACIER",
+    "hint": "Grande masse de glace en haute montagne.",
+    "day": 182
+  },
+  {
+    "word": "NAGER",
+    "hint": "Avancer dans l'eau en bougeant les bras et les jambes.",
+    "day": 183
+  },
+  {
+    "word": "BALEINE",
+    "hint": "Le plus grand mammifère marin qui vit dans les océans.",
+    "day": 184
+  },
+  {
+    "word": "MARRON",
+    "hint": "Couleur du bois, de la terre et du chocolat.",
+    "day": 185
+  },
+  {
+    "word": "OUVRIR",
+    "hint": "Écarter ce qui ferme une porte ou une boîte.",
+    "day": 186
+  },
+  {
+    "word": "GRAINE",
+    "hint": "Petit élément que l'on plante pour faire pousser une fleur.",
+    "day": 187
+  },
+  {
+    "word": "CHIFFRE",
+    "hint": "Signe de 0 à 9 qui sert à écrire les nombres.",
+    "day": 188
+  },
+  {
+    "word": "BONNET",
+    "hint": "Coiffure en laine qui garde la tête et les oreilles au chaud.",
+    "day": 189
+  },
+  {
+    "word": "HIVER",
+    "hint": "Saison la plus froide de l'année.",
+    "day": 190
+  },
+  {
+    "word": "CONFITURE",
+    "hint": "Fruits cuits avec du sucre que l'on tartine le matin.",
+    "day": 191
+  },
+  {
+    "word": "CAROTTE",
+    "hint": "Légume orange et croquant qui pousse sous la terre.",
+    "day": 192
+  },
+  {
+    "word": "BOTTE",
+    "hint": "Chaussure haute qui monte sur la jambe contre la pluie ou la neige.",
+    "day": 193
+  },
+  {
+    "word": "CAMION",
+    "hint": "Gros véhicule qui transporte des marchandises.",
+    "day": 194
+  },
+  {
+    "word": "VOLCAN",
+    "hint": "Montagne d'où peut sortir de la lave brûlante.",
+    "day": 195
+  },
+  {
+    "word": "JUPE",
+    "hint": "Vêtement qui descend de la taille aux genoux.",
+    "day": 196
+  },
+  {
+    "word": "LUNDI",
+    "hint": "Premier jour de la semaine d'école.",
+    "day": 197
+  },
+  {
+    "word": "TROUVER",
+    "hint": "Découvrir ce que l'on cherchait.",
+    "day": 198
+  },
+  {
+    "word": "FANTOME",
+    "hint": "Apparition blanche qui hante les vieux châteaux dans les histoires.",
+    "day": 199
+  },
+  {
+    "word": "ZEBRE",
+    "hint": "Animal d'Afrique qui ressemble à un cheval rayé de noir et blanc.",
+    "day": 200
+  },
+  {
+    "word": "CISEAUX",
+    "hint": "Outil à deux lames qui sert à découper du papier.",
+    "day": 201
+  },
+  {
+    "word": "TIGRE",
+    "hint": "Grand félin orange rayé de noir qui vit en Asie.",
+    "day": 202
+  },
+  {
+    "word": "DAUPHIN",
+    "hint": "Mammifère marin très intelligent qui saute hors de l'eau.",
+    "day": 203
+  },
+  {
+    "word": "FACILE",
+    "hint": "Qui se fait sans effort ni difficulté.",
+    "day": 204
+  },
+  {
+    "word": "AOUT",
+    "hint": "Huitième mois de l'année.",
+    "day": 205
+  },
+  {
+    "word": "PATATE",
+    "hint": "Autre nom familier de la pomme de terre.",
+    "day": 206
+  },
+  {
+    "word": "PATIENCE",
+    "hint": "Qualité de celui qui sait attendre calmement.",
+    "day": 207
+  },
+  {
+    "word": "HIBOU",
+    "hint": "Oiseau de nuit aux grands yeux ronds qui fait hou-hou.",
+    "day": 208
+  },
+  {
+    "word": "FEVRIER",
+    "hint": "Deuxième mois de l'année, le plus court.",
+    "day": 209
+  },
+  {
+    "word": "CLOWN",
+    "hint": "Personnage drôle au nez rouge qui fait rire au cirque.",
+    "day": 210
+  },
+  {
+    "word": "NOIR",
+    "hint": "Couleur la plus sombre, comme la nuit sans étoiles.",
+    "day": 211
+  },
+  {
+    "word": "BILLE",
+    "hint": "Petite boule en verre avec laquelle on joue dans la cour.",
+    "day": 212
+  },
+  {
+    "word": "CASQUETTE",
+    "hint": "Chapeau souple avec une visière devant.",
+    "day": 213
+  },
+  {
+    "word": "HERBE",
+    "hint": "Plante verte et fine qui recouvre les prairies.",
+    "day": 214
+  },
+  {
+    "word": "VERRE",
+    "hint": "Récipient transparent dans lequel on boit.",
+    "day": 215
+  },
+  {
+    "word": "CHANSON",
+    "hint": "Air musical accompagné de paroles que l'on chante.",
+    "day": 216
+  },
+  {
+    "word": "CANAPE",
+    "hint": "Grand siège confortable pour plusieurs personnes.",
+    "day": 217
+  },
+  {
+    "word": "CHEVALIER",
+    "hint": "Guerrier du Moyen Âge protégé par une armure.",
+    "day": 218
+  },
+  {
+    "word": "LAIT",
+    "hint": "Boisson blanche produite par les vaches.",
+    "day": 219
+  },
+  {
+    "word": "KIWI",
+    "hint": "Petit fruit marron et poilu à l'extérieur, vert à l'intérieur.",
+    "day": 220
+  },
+  {
+    "word": "CHOCOLAT",
+    "hint": "Friandise brune fabriquée à partir des fèves de cacao.",
+    "day": 221
+  },
+  {
+    "word": "MIROIR",
+    "hint": "Surface brillante dans laquelle on voit son reflet.",
+    "day": 222
+  },
+  {
+    "word": "FEUILLE",
+    "hint": "Élément vert qui pousse sur les branches des arbres.",
+    "day": 223
+  },
+  {
+    "word": "PHOQUE",
+    "hint": "Mammifère marin qui se prélasse sur la banquise.",
+    "day": 224
+  },
+  {
+    "word": "FRAISE",
+    "hint": "Petit fruit rouge d'été avec plein de petits grains.",
+    "day": 225
+  },
+  {
+    "word": "ROUGE",
+    "hint": "Couleur des fraises, des coquelicots et des camions de pompiers.",
+    "day": 226
+  },
+  {
+    "word": "GLACE",
+    "hint": "Dessert très froid et sucré que l'on lèche en cornet.",
+    "day": 227
+  },
+  {
+    "word": "CEINTURE",
+    "hint": "Bande de cuir ou tissu qui tient le pantalon à la taille.",
+    "day": 228
+  },
+  {
+    "word": "CHAUSSETTE",
+    "hint": "Vêtement en tissu que l'on met sur le pied avant la chaussure.",
+    "day": 229
+  },
+  {
+    "word": "LUMIERE",
+    "hint": "Ce qui éclaire et permet de voir les objets.",
+    "day": 230
+  },
+  {
+    "word": "CHAMEAU",
+    "hint": "Animal du désert qui possède deux bosses sur le dos.",
+    "day": 231
+  },
+  {
+    "word": "EQUIPE",
+    "hint": "Groupe de joueurs qui jouent ensemble.",
+    "day": 232
+  },
+  {
+    "word": "JOUER",
+    "hint": "S'amuser avec un jeu ou des amis.",
+    "day": 233
+  },
+  {
+    "word": "MATCH",
+    "hint": "Rencontre sportive entre deux joueurs ou deux équipes.",
+    "day": 234
+  },
+  {
+    "word": "PLANETE",
+    "hint": "Gros astre rond comme la Terre qui tourne autour du Soleil.",
+    "day": 235
+  },
+  {
+    "word": "JAUNE",
+    "hint": "Couleur du soleil, des citrons et des poussins.",
+    "day": 236
+  },
+  {
+    "word": "CIRQUE",
+    "hint": "Spectacle sous un chapiteau avec des clowns et des acrobates.",
+    "day": 237
+  },
+  {
+    "word": "BATEAU",
+    "hint": "Il flotte et avance sur l'eau de la mer ou des rivières.",
+    "day": 238
+  },
+  {
+    "word": "MAILLOT",
+    "hint": "Vêtement utilisé pour se baigner ou faire du sport.",
+    "day": 239
+  },
+  {
+    "word": "FERMIER",
+    "hint": "Personne qui travaille à la ferme avec les animaux et les cultures.",
+    "day": 240
+  },
+  {
+    "word": "LETTRE",
+    "hint": "Signe de l'alphabet, ou courrier envoyé dans une enveloppe.",
+    "day": 241
+  },
+  {
+    "word": "SAUT",
+    "hint": "Action de s'élever au-dessus du sol.",
+    "day": 242
+  },
+  {
+    "word": "MIDI",
+    "hint": "Milieu de la journée, heure du déjeuner.",
+    "day": 243
+  },
+  {
+    "word": "FACTEUR",
+    "hint": "Personne qui distribue le courrier dans les boîtes aux lettres.",
+    "day": 244
+  },
+  {
+    "word": "VACANCES",
+    "hint": "Période de repos où il n'y a pas d'école.",
+    "day": 245
+  },
+  {
+    "word": "PRINTEMPS",
+    "hint": "Saison où les fleurs poussent et les oiseaux chantent.",
+    "day": 246
+  },
+  {
+    "word": "MIEL",
+    "hint": "Substance sucrée et dorée fabriquée par les abeilles.",
+    "day": 247
+  },
+  {
+    "word": "THEATRE",
+    "hint": "Lieu où des acteurs jouent une pièce sur scène.",
+    "day": 248
+  },
+  {
+    "word": "PEINTRE",
+    "hint": "Artiste qui réalise des tableaux ou artisan qui peint les murs.",
+    "day": 249
+  },
+  {
+    "word": "CARTE",
+    "hint": "Petit rectangle illustré utilisé pour jouer ou se repérer.",
+    "day": 250
+  },
+  {
+    "word": "PAIN",
+    "hint": "Aliment de base fait avec de la farine, de l'eau et de la levure.",
+    "day": 251
+  },
+  {
+    "word": "PLEURER",
+    "hint": "Verser des larmes quand on est triste ou qu'on a mal.",
+    "day": 252
+  },
+  {
+    "word": "JUIN",
+    "hint": "Sixième mois de l'année, début de l'été.",
+    "day": 253
+  },
+  {
+    "word": "BOUCHE",
+    "hint": "Ouverture du visage avec les lèvres et les dents pour parler et manger.",
+    "day": 254
+  },
+  {
+    "word": "TABLE",
+    "hint": "Meuble plat sur pieds où l'on pose ses affaires ou son assiette.",
+    "day": 255
+  },
+  {
+    "word": "CHAUD",
+    "hint": "Qui a une température élevée, comme le soleil d'été.",
+    "day": 256
+  },
+  {
+    "word": "PIZZA",
+    "hint": "Spécialité italienne ronde garnie de tomate et de fromage.",
+    "day": 257
+  },
+  {
+    "word": "TABLIER",
+    "hint": "Vêtement que l'on attache devant soi pour ne pas se salir.",
+    "day": 258
+  },
+  {
+    "word": "DECEMBRE",
+    "hint": "Douzième et dernier mois de l'année.",
+    "day": 259
+  },
+  {
+    "word": "CUILLERE",
+    "hint": "Couvert creux pour manger la soupe ou le dessert.",
+    "day": 260
+  },
+  {
+    "word": "PECHEUR",
+    "hint": "Personne qui attrape des poissons dans la mer ou la rivière.",
+    "day": 261
+  },
+  {
+    "word": "MELON",
+    "hint": "Gros fruit rond et sucré que l'on mange bien frais en été.",
+    "day": 262
+  },
+  {
+    "word": "REGLE",
+    "hint": "Instrument plat et gradué pour tracer des traits droits.",
+    "day": 263
+  },
+  {
+    "word": "MAIN",
+    "hint": "Partie au bout du bras avec cinq doigts.",
+    "day": 264
+  },
+  {
+    "word": "LIVRE",
+    "hint": "On tourne ses pages pour lire une belle histoire.",
+    "day": 265
+  },
+  {
+    "word": "COMPOTE",
+    "hint": "Dessert préparé avec des fruits cuits et écrasés.",
+    "day": 266
+  },
+  {
+    "word": "PAGE",
+    "hint": "Un côté d'une feuille d'un livre ou d'un cahier.",
+    "day": 267
+  },
+  {
+    "word": "NATATION",
+    "hint": "Sport qui consiste à nager dans une piscine.",
+    "day": 268
+  },
+  {
+    "word": "LOUP",
+    "hint": "Animal sauvage qui ressemble à un grand chien et hurle à la lune.",
+    "day": 269
+  },
+  {
+    "word": "CRAIE",
+    "hint": "Petit bâton blanc ou coloré pour écrire sur le tableau noir.",
+    "day": 270
+  },
+  {
+    "word": "MAISON",
+    "hint": "Bâtiment avec un toit et des fenêtres où habite une famille.",
+    "day": 271
+  },
+  {
+    "word": "JANVIER",
+    "hint": "Premier mois de l'année.",
+    "day": 272
+  },
+  {
+    "word": "OCEAN",
+    "hint": "Très grande étendue d'eau salée qui entoure les continents.",
+    "day": 273
+  },
+  {
+    "word": "TENNIS",
+    "hint": "Sport où l'on frappe une balle jaune avec une raquette.",
+    "day": 274
+  },
+  {
+    "word": "VENTRE",
+    "hint": "Partie avant du corps sous la poitrine.",
+    "day": 275
+  },
+  {
+    "word": "CASCADE",
+    "hint": "Chute d'eau qui tombe d'une falaise ou d'un rocher.",
+    "day": 276
+  },
+  {
+    "word": "DIMANCHE",
+    "hint": "Dernier jour de la semaine, jour de repos.",
+    "day": 277
+  },
+  {
+    "word": "MARS",
+    "hint": "Troisième mois de l'année, début du printemps.",
+    "day": 278
+  },
+  {
+    "word": "COUDE",
+    "hint": "Articulation au milieu du bras.",
+    "day": 279
+  },
+  {
+    "word": "GUITARE",
+    "hint": "Instrument de musique en bois avec six cordes que l'on pince.",
+    "day": 280
+  },
+  {
+    "word": "SALON",
+    "hint": "Pièce principale où la famille se détend.",
+    "day": 281
+  },
+  {
+    "word": "MUSIQUE",
+    "hint": "Art de combiner les sons et les rythmes.",
+    "day": 282
+  },
+  {
+    "word": "OREILLE",
+    "hint": "Organe sur le côté de la tête qui permet d'entendre.",
+    "day": 283
+  },
+  {
+    "word": "MOTO",
+    "hint": "Véhicule à deux roues équipé d'un moteur.",
+    "day": 284
+  },
+  {
+    "word": "LION",
+    "hint": "On l'appelle le roi des animaux, il a une grande crinière.",
+    "day": 285
+  },
+  {
+    "word": "JARDINIER",
+    "hint": "Personne qui s'occupe des plantes, des fleurs et des arbres.",
+    "day": 286
+  },
+  {
+    "word": "FAMILLE",
+    "hint": "Ensemble des parents, enfants, frères et sœurs.",
+    "day": 287
+  },
+  {
+    "word": "VACHE",
+    "hint": "Animal de la ferme qui broute l'herbe et donne du lait.",
+    "day": 288
+  },
+  {
+    "word": "MARDI",
+    "hint": "Deuxième jour de la semaine.",
+    "day": 289
+  },
+  {
+    "word": "FROID",
+    "hint": "Qui a une température basse, comme un glaçon.",
+    "day": 290
+  },
+  {
+    "word": "BEURRE",
+    "hint": "Matière grasse jaune obtenue à partir de la crème du lait.",
+    "day": 291
+  },
+  {
+    "word": "RADIS",
+    "hint": "Petit légume rose et blanc un peu piquant qui croque.",
+    "day": 292
+  },
+  {
+    "word": "SOURIS",
+    "hint": "Tout petit rongeur gris qui aime le fromage.",
+    "day": 293
+  },
+  {
+    "word": "FOOTBALL",
+    "hint": "Sport d'équipe où l'on tape dans un ballon avec les pieds.",
+    "day": 294
+  },
+  {
+    "word": "ORANGE",
+    "hint": "Fruit rond de couleur orange plein de vitamine C.",
+    "day": 295
+  },
+  {
+    "word": "FORT",
+    "hint": "Qui a beaucoup de puissance physique.",
+    "day": 296
+  },
+  {
+    "word": "ASSIETTE",
+    "hint": "Objet plat et rond dans lequel on sert la nourriture.",
+    "day": 297
+  },
+  {
+    "word": "HARICOT",
+    "hint": "Légume vert fin et allongé.",
+    "day": 298
+  },
+  {
+    "word": "CHEVRE",
+    "hint": "Animal à cornes et barbiche qui donne du lait pour faire du fromage.",
+    "day": 299
+  },
+  {
+    "word": "CAHIER",
+    "hint": "Assemblage de feuilles de papier reliées pour écrire ses leçons.",
+    "day": 300
+  },
+  {
+    "word": "STYLO",
+    "hint": "Instrument rempli d'encre pour écrire.",
+    "day": 301
+  },
+  {
+    "word": "SEPTEMBRE",
+    "hint": "Neuvième mois de l'année, celui de la rentrée des classes.",
+    "day": 302
+  },
+  {
+    "word": "SALE",
+    "hint": "Qui a besoin d'être nettoyé, ou qui contient du sel.",
+    "day": 303
+  },
+  {
+    "word": "PYJAMA",
+    "hint": "Vêtement confortable que l'on porte pour dormir.",
+    "day": 304
+  },
+  {
+    "word": "FLUTE",
+    "hint": "Instrument à vent dans lequel on souffle.",
+    "day": 305
+  },
+  {
+    "word": "POLICIER",
+    "hint": "Personne chargée de faire respecter la loi et de protéger.",
+    "day": 306
+  },
+  {
+    "word": "ESPACE",
+    "hint": "Immense étendue au-delà de notre ciel où se trouvent les étoiles.",
+    "day": 307
+  },
+  {
+    "word": "CASTOR",
+    "hint": "Rongeur qui construit des barrages en bois sur les rivières.",
+    "day": 308
+  },
+  {
+    "word": "SOURIRE",
+    "hint": "Expression douce du visage qui montre que l'on est content.",
+    "day": 309
+  },
+  {
+    "word": "FENETRE",
+    "hint": "Ouverture vitrée dans un mur pour laisser entrer la lumière.",
+    "day": 310
+  },
+  {
+    "word": "LUNE",
+    "hint": "Astre rond et blanc qui éclaire la nuit.",
+    "day": 311
+  },
+  {
+    "word": "CITRON",
+    "hint": "Fruit jaune très acide qui sert à faire de la limonade.",
+    "day": 312
+  },
+  {
+    "word": "FACTURE",
+    "hint": "Document indiquant le prix à payer.",
+    "day": 313
+  },
+  {
+    "word": "EPAULE",
+    "hint": "Partie du corps qui relie le bras au tronc.",
+    "day": 314
+  },
+  {
+    "word": "CHAPEAU",
+    "hint": "Coiffure avec un bord qui protège du soleil ou de la pluie.",
+    "day": 315
+  },
+  {
+    "word": "JARDIN",
+    "hint": "Terrain autour de la maison où poussent fleurs et légumes.",
+    "day": 316
+  },
+  {
+    "word": "RAISIN",
+    "hint": "Fruit poussant en grappes sur la vigne.",
+    "day": 317
+  },
+  {
+    "word": "MAGICIEN",
+    "hint": "Artiste qui réalise des tours mystérieux.",
+    "day": 318
+  },
+  {
+    "word": "FEUTRE",
+    "hint": "Crayon dont la pointe est imbibée d'encre colorée.",
+    "day": 319
+  },
+  {
+    "word": "AUTOMNE",
+    "hint": "Saison où les feuilles des arbres jaunissent et tombent.",
+    "day": 320
+  },
+  {
+    "word": "AVION",
+    "hint": "Il a deux grandes ailes et vole très haut dans le ciel.",
+    "day": 321
+  },
+  {
+    "word": "SERPENT",
+    "hint": "Reptile sans pattes qui rampe sur le sol et siffle.",
+    "day": 322
+  },
+  {
+    "word": "PIERRE",
+    "hint": "Morceau de roche dur trouvé sur le sol.",
+    "day": 323
+  },
+  {
+    "word": "SUCRE",
+    "hint": "Poudre blanche douce tirée de la betterave ou de la canne.",
+    "day": 324
+  },
+  {
+    "word": "ECRIRE",
+    "hint": "Tracer des lettres et des mots sur une feuille.",
+    "day": 325
+  },
+  {
+    "word": "POELE",
+    "hint": "Ustensile plat avec un manche pour faire cuire.",
+    "day": 326
+  },
+  {
+    "word": "DENT",
+    "hint": "Petit os blanc dans la bouche qui sert à croquer.",
+    "day": 327
+  },
+  {
+    "word": "SOIR",
+    "hint": "Fin de la journée quand le soleil se couche.",
+    "day": 328
+  },
+  {
+    "word": "NUAGE",
+    "hint": "Masse blanche ou grise dans le ciel qui apporte parfois la pluie.",
+    "day": 329
+  },
+  {
+    "word": "GENOU",
+    "hint": "Articulation au milieu de la jambe.",
+    "day": 330
+  },
+  {
+    "word": "MERCREDI",
+    "hint": "Jour au milieu de la semaine où il n'y a souvent pas école.",
+    "day": 331
+  },
+  {
+    "word": "PULL",
+    "hint": "Vêtement chaud en laine ou coton que l'on enfile par la tête.",
+    "day": 332
+  },
+  {
+    "word": "GOMME",
+    "hint": "Petit objet souple qui sert à effacer le crayon à papier.",
+    "day": 333
+  },
+  {
+    "word": "ROBOT",
+    "hint": "Machine automatique qui peut bouger ou accomplir des tâches.",
+    "day": 334
+  },
+  {
+    "word": "FUSEE",
+    "hint": "Engin spatial qui décolle vers les étoiles.",
+    "day": 335
+  },
+  {
+    "word": "ARBRE",
+    "hint": "Grande plante avec un tronc en bois, des branches et des feuilles.",
+    "day": 336
+  },
+  {
+    "word": "CARTABLE",
+    "hint": "Sac que l'on porte sur le dos pour transporter ses affaires d'école.",
+    "day": 337
+  },
+  {
+    "word": "VIOLON",
+    "hint": "Petit instrument à cordes que l'on joue avec un archet.",
+    "day": 338
+  },
+  {
+    "word": "SANDALE",
+    "hint": "Chaussure légère et ouverte pour l'été.",
+    "day": 339
+  },
+  {
+    "word": "PROPRE",
+    "hint": "Qui n'est pas sale.",
+    "day": 340
+  },
+  {
+    "word": "TRISTE",
+    "hint": "Qui a du chagrin, le contraire de joyeux.",
+    "day": 341
+  },
+  {
+    "word": "PEINTURE",
+    "hint": "Couleur liquide appliquée avec un pinceau.",
+    "day": 342
+  },
+  {
+    "word": "PANDA",
+    "hint": "Ours noir et blanc de Chine qui mange du bambou.",
+    "day": 343
+  },
+  {
+    "word": "CLEF",
+    "hint": "Petit objet en métal qui ouvre une serrure.",
+    "day": 344
+  },
+  {
+    "word": "TOUPIE",
+    "hint": "Jouet qui tourne très vite sur sa pointe.",
+    "day": 345
+  },
+  {
+    "word": "DOUX",
+    "hint": "Agréable au toucher, comme le pelage d'un chaton.",
+    "day": 346
+  },
+  {
+    "word": "CHERCHER",
+    "hint": "Essayer de découvrir où se trouve quelque chose.",
+    "day": 347
+  },
+  {
+    "word": "PINGOUIN",
+    "hint": "Oiseau noir et blanc des régions froides qui nage très bien.",
+    "day": 348
+  },
+  {
+    "word": "DANSER",
+    "hint": "Bouger son corps en suivant le rythme de la musique.",
+    "day": 349
+  },
+  {
+    "word": "DOUCHE",
+    "hint": "Endroit de la salle de bain où l'on se lave sous un jet d'eau.",
+    "day": 350
+  },
+  {
+    "word": "TOIT",
+    "hint": "Partie supérieure qui couvre et protège une maison.",
+    "day": 351
+  },
+  {
+    "word": "VENT",
+    "hint": "Air en mouvement qui fait bouger les feuilles des arbres.",
+    "day": 352
+  },
+  {
+    "word": "MANGER",
+    "hint": "Avaler de la nourriture pour se nourrir.",
+    "day": 353
+  },
+  {
+    "word": "PELUCHE",
+    "hint": "Jouet tout doux en forme d'animal pour faire des câlins.",
+    "day": 354
+  },
+  {
+    "word": "ORAGE",
+    "hint": "Tempête avec des éclairs et le bruit du tonnerre.",
+    "day": 355
+  },
+  {
+    "word": "CHEMISE",
+    "hint": "Vêtement à manches et col fermé par des boutons.",
+    "day": 356
+  },
+  {
+    "word": "MONTAGNE",
+    "hint": "Relief très élevé avec des sommets parfois enneigés.",
+    "day": 357
+  },
+  {
+    "word": "PRENDRE",
+    "hint": "Saisir un objet avec sa main.",
+    "day": 358
+  },
+  {
+    "word": "CHAUSSURE",
+    "hint": "Accessoire en cuir ou toile qui protège le pied pour marcher.",
+    "day": 359
+  },
+  {
+    "word": "TRAIN",
+    "hint": "Moyen de transport très long qui roule sur des rails.",
+    "day": 360
+  },
+  {
+    "word": "RAPIDE",
+    "hint": "Qui va très vite, comme un guépard.",
+    "day": 361
+  },
+  {
+    "word": "POULE",
+    "hint": "Oiseau de la ferme qui pond des œufs.",
+    "day": 362
+  },
+  {
+    "word": "POMME",
+    "hint": "Fruit rond, rouge ou vert, qui pousse dans un verger.",
+    "day": 363
+  },
+  {
+    "word": "MATIN",
+    "hint": "Début de la journée quand le soleil se lève.",
+    "day": 364
+  },
+  {
+    "word": "TOMATE",
+    "hint": "Légume-fruit rouge et rond utilisé dans les salades et sauces.",
+    "day": 365
+  }
+]
