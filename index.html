@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sutom Kids</title>
+  <style>
+    :root {
+      --bg-color: #f0f7ff;
+      --primary: #2563eb;
+      --correct: #ef4444;
+      --present: #f59e0b;
+      --absent: #94a3b8;
+      --tile-bg: #ffffff;
+      --border: #cbd5e1;
+      --text: #1e293b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px 10px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: var(--primary);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: #64748b;
+      margin-top: 4px;
+    }
+
+    .hint-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 6px;
+    }
+
+    .hint-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #475569;
+      cursor: pointer;
+      user-select: none;
+      background: #ffffff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+    }
+
+    .hint-toggle input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    #hint-box {
+      display: none;
+      background-color: #fef3c7;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      max-width: 460px;
+      text-align: center;
+    }
+
+    #hint-box.visible {
+      display: block;
+    }
+
+    #message {
+      min-height: 28px;
+      margin: 8px 0;
+      font-weight: bold;
+      font-size: 1.1rem;
+      color: var(--primary);
+      text-align: center;
+    }
+
+    #board {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .row {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+    }
+
+    .tile {
+      width: 48px;
+      height: 48px;
+      border: 2px solid var(--border);
+      background-color: var(--tile-bg);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      user-select: none;
+      transition: transform 0.2s, background-color 0.3s;
+    }
+
+    .tile.filled {
+      border-color: var(--primary);
+      transform: scale(1.04);
+    }
+
+    .tile.correct {
+      background-color: var(--correct);
+      border-color: var(--correct);
+      color: white;
+    }
+
+    .tile.present {
+      background-color: var(--present);
+      border-color: var(--present);
+      color: white;
+      border-radius: 50%;
+    }
+
+    .tile.absent {
+      background-color: var(--absent);
+      border-color: var(--absent);
+      color: white;
+    }
+
+    #keyboard {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      width: 100%;
+      max-width: 520px;
+    }
+
+    .kb-row {
+      display: flex;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .key {
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 0;
+      flex: 1;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      text-transform: uppercase;
+      color: var(--text);
+      box-shadow: 0 2px 0 var(--border);
+      transition: background-color 0.2s;
+    }
+
+    .key:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+
+    .key.wide {
+      flex: 1.6;
+      font-size: 0.85rem;
+      background-color: #e2e8f0;
+    }
+
+    .key.correct { background-color: var(--correct); color: white; border-color: var(--correct); }
+    .key.present { background-color: var(--present); color: white; border-color: var(--present); }
+    .key.absent  { background-color: var(--absent);  color: white; border-color: var(--absent); }
+
+    .controls {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+    }
+
+    button.btn {
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button.btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    @media (max-width: 450px) {
+      .tile { width: 40px; height: 40px; font-size: 1.25rem; }
+      .key { padding: 10px 0; font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sutom Kids</h1>
+    <p class="subtitle">Devine le mot en 6 essais !</p>
+  </header>
+
+  <div class="hint-container">
+    <label class="hint-toggle">
+      <input type="checkbox" id="hint-checkbox">
+      Afficher un indice
+    </label>
+    <div id="hint-box"></div>
+  </div>
+
+  <div id="message"></div>
+  <div id="board"></div>
+  <div id="keyboard"></div>
+
+  <div class="controls">
+    <button class="btn" onclick="initGame()">Nouveau mot</button>
+  </div>
+
+  <script>
+    const WORDS = [
+      { word: "CHAT", hint: "Petit animal domestique qui miaule et adore le lait." },
+      { word: "CHIEN", hint: "Le meilleur ami de l'homme, il aboie et remue la queue." },
+      { word: "LION", hint: "On l'appelle le roi des animaux, il a une grande crinière." },
+      { word: "LAPIN", hint: "Il a de longues oreilles et adore croquer des carottes." },
+      { word: "CHEVAL", hint: "Grand animal qui galope et que l'on peut monter." },
+      { word: "POMME", hint: "Fruit rond, rouge ou vert, qui pousse dans un verger." },
+      { word: "BANANE", hint: "Fruit jaune et courbé qu'il faut éplucher avant de manger." },
+      { word: "FRAISE", hint: "Petit fruit rouge d'été avec plein de petits grains." },
+      { word: "SOLEIL", hint: "Étoile brillante qui nous éclaire et nous réchauffe le jour." },
+      { word: "NUAGE", hint: "Masse blanche ou grise dans le ciel qui apporte parfois la pluie." },
+      { word: "ARBRE", hint: "Grande plante avec un tronc en bois, des branches et des feuilles." },
+      { word: "ECOLE", hint: "Endroit où l'on va pour apprendre à lire, écrire et compter." },
+      { word: "CRAYON", hint: "Objet en bois avec une mine pour écrire ou dessiner." },
+      { word: "LIVRE", hint: "On tourne ses pages pour lire une belle histoire." },
+      { word: "MAISON", hint: "Bâtiment avec un toit et des fenêtres où habite une famille." },
+      { word: "BALLON", hint: "Objet rond que l'on fait rebondir ou dans lequel on tape au foot." },
+      { word: "TRAIN", hint: "Moyen de transport très long qui roule sur des rails." },
+      { word: "AVION", hint: "Il a deux grandes ailes et vole très haut dans le ciel." },
+      { word: "BATEAU", hint: "Il flotte et avance sur l'eau de la mer ou des rivières." },
+      { word: "VELO", hint: "Il a deux roues et avance quand on appuie sur les pédales." }
+    ];
+
+    const MAX_ATTEMPTS = 6;
+    const KEYBOARD_ROWS = [
+      ["A", "Z", "E", "R", "T", "Y", "U", "I", "O", "P"],
+      ["Q", "S", "D", "F", "G", "H", "J", "K", "L", "M"],
+      ["ENTRER", "W", "X", "C", "V", "B", "N", "EFFACER"]
+    ];
+
+    let targetWord = "";
+    let currentHint = "";
+    let currentRow = 0;
+    let currentGuess = "";
+    let gameOver = false;
+    let keyStatuses = {};
+
+    const boardEl = document.getElementById("board");
+    const keyboardEl = document.getElementById("keyboard");
+    const messageEl = document.getElementById("message");
+    const hintCheckbox = document.getElementById("hint-checkbox");
+    const hintBox = document.getElementById("hint-box");
+
+    hintCheckbox.addEventListener("change", () => {
+      if (hintCheckbox.checked) {
+        hintBox.classList.add("visible");
+      } else {
+        hintBox.classList.remove("visible");
+      }
+    });
+
+    function normalize(str) {
+      return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
+    }
+
+    function initGame() {
+      const randomEntry = WORDS[Math.floor(Math.random() * WORDS.length)];
+      targetWord = normalize(randomEntry.word);
+      currentHint = randomEntry.hint;
+
+      hintCheckbox.checked = false;
+      hintBox.classList.remove("visible");
+      hintBox.textContent = `Indice : ${currentHint}`;
+
+      currentRow = 0;
+      currentGuess = targetWord[0];
+      gameOver = false;
+      keyStatuses = {};
+      messageEl.textContent = "";
+
+      renderBoard();
+      renderKeyboard();
+      updateCurrentRowDisplay();
+    }
+
+    function renderBoard() {
+      boardEl.innerHTML = "";
+      for (let r = 0; r < MAX_ATTEMPTS; r++) {
+        const rowEl = document.createElement("div");
+        rowEl.className = "row";
+        rowEl.id = `row-${r}`;
+
+        for (let c = 0; c < targetWord.length; c++) {
+          const tileEl = document.createElement("div");
+          tileEl.className = "tile";
+          tileEl.id = `tile-${r}-${c}`;
+          if (r === 0 && c === 0) {
+            tileEl.textContent = targetWord[0];
+            tileEl.classList.add("correct");
+          }
+          rowEl.appendChild(tileEl);
+        }
+        boardEl.appendChild(rowEl);
+      }
+    }
+
+    function renderKeyboard() {
+      keyboardEl.innerHTML = "";
+      KEYBOARD_ROWS.forEach(row => {
+        const rowEl = document.createElement("div");
+        rowEl.className = "kb-row";
+
+        row.forEach(key => {
+          const btn = document.createElement("button");
+          btn.className = "key";
+          btn.textContent = key === "EFFACER" ? "⌫" : key;
+          btn.dataset.key = key;
+
+          if (key === "ENTRER" || key === "EFFACER") {
+            btn.classList.add("wide");
+          }
+          if (keyStatuses[key]) {
+            btn.classList.add(keyStatuses[key]);
+          }
+
+          btn.addEventListener("click", () => handleInput(key));
+          rowEl.appendChild(btn);
+        });
+        keyboardEl.appendChild(rowEl);
+      });
+    }
+
+    function updateCurrentRowDisplay() {
+      if (gameOver) return;
+      for (let c = 0; c < targetWord.length; c++) {
+        const tile = document.getElementById(`tile-${currentRow}-${c}`);
+        tile.textContent = currentGuess[c] || (c === 0 ? targetWord[0] : "");
+        if (currentGuess[c]) {
+          tile.classList.add("filled");
+        } else {
+          tile.classList.remove("filled");
+        }
+      }
+    }
+
+    function handleInput(key) {
+      if (gameOver) return;
+      messageEl.textContent = "";
+
+      if (key === "EFFACER" || key === "BACKSPACE") {
+        if (currentGuess.length > 1) {
+          currentGuess = currentGuess.slice(0, -1);
+          updateCurrentRowDisplay();
+        }
+      } else if (key === "ENTRER" || key === "ENTER") {
+        submitGuess();
+      } else if (/^[A-Z]$/.test(key)) {
+        if (currentGuess.length < targetWord.length) {
+          currentGuess += key;
+          updateCurrentRowDisplay();
+        }
+      }
+    }
+
+    function submitGuess() {
+      if (currentGuess.length !== targetWord.length) {
+        messageEl.textContent = `Le mot doit contenir ${targetWord.length} lettres !`;
+        return;
+      }
+
+      const result = Array(targetWord.length).fill("absent");
+      const targetLetters = targetWord.split("");
+      const guessLetters = currentGuess.split("");
+
+      for (let i = 0; i < targetWord.length; i++) {
+        if (guessLetters[i] === targetLetters[i]) {
+          result[i] = "correct";
+          targetLetters[i] = null;
+          guessLetters[i] = null;
+        }
+      }
+
+      for (let i = 0; i < targetWord.length; i++) {
+        if (guessLetters[i] !== null) {
+          const foundIndex = targetLetters.indexOf(guessLetters[i]);
+          if (foundIndex !== -1) {
+            result[i] = "present";
+            targetLetters[foundIndex] = null;
+          }
+        }
+      }
+
+      for (let i = 0; i < targetWord.length; i++) {
+        const tile = document.getElementById(`tile-${currentRow}-${i}`);
+        const letter = currentGuess[i];
+        tile.classList.remove("filled");
+        tile.classList.add(result[i]);
+
+        const currentStatus = keyStatuses[letter];
+        if (result[i] === "correct") {
+          keyStatuses[letter] = "correct";
+        } else if (result[i] === "present" && currentStatus !== "correct") {
+          keyStatuses[letter] = "present";
+        } else if (result[i] === "absent" && !currentStatus) {
+          keyStatuses[letter] = "absent";
+        }
+      }
+
+      renderKeyboard();
+
+      if (currentGuess === targetWord) {
+        messageEl.textContent = `Bravo ! Tu as trouvé le mot ${targetWord} !`;
+        gameOver = true;
+        return;
+      }
+
+      currentRow++;
+      if (currentRow >= MAX_ATTEMPTS) {
+        messageEl.textContent = `Dommage ! Le mot était : ${targetWord}`;
+        gameOver = true;
+        return;
+      }
+
+      currentGuess = targetWord[0];
+      updateCurrentRowDisplay();
+    }
+
+    document.addEventListener("keydown", (e) => {
+      const key = normalize(e.key);
+      if (key === "BACKSPACE" || key === "ENTER" || /^[A-Z]$/.test(key)) {
+        handleInput(key);
+      }
+    });
+
+    initGame();
+  </script>
+</body>
+</html>
